@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.egg-info/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+.pytest_cache/
+
+# Storage
+storage/
+
+# Database
+*.db
+*.sqlite
+*.rdb
+dump.rdb
+
+# Local demo verification artifacts (screenshots, transcripts) — not part of the product
+_demo_proof/
